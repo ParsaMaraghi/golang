@@ -1,4 +1,4 @@
-package main
+package basics
 
 const month int
 const pi = 3.14
